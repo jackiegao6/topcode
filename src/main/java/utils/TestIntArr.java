@@ -8,7 +8,7 @@ public class TestIntArr {
      * 根据输入获取数组类型用例
      * @return
      */
-    public int[] getIntArrExample() {
+    public static int[] getIntArrExample() {
         Scanner sc = new Scanner(System.in);
         System.out.println("请输入一行数字，以空格分开...");
         String line = sc.nextLine();
